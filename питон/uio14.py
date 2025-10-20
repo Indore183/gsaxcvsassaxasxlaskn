@@ -1,0 +1,11 @@
+#1
+"""
+a=list(input())
+b=a[:len(a)//2:]
+c=a[len(a)//2::]
+b.sort()
+c.sort()
+c=c[::-1]
+print(b+c)
+"""
+#2
